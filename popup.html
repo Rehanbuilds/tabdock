@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TabDock</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Header -->
+    <div class="header">
+
+      <div class="brand">
+
+        <img
+          src="icons/logo.png"
+          alt="TabDock"
+          class="logo"
+        >
+
+        <div>
+          <h1>TabDock</h1>
+          <p>Save your browser like a save file.</p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Session Name -->
+    <input
+      type="text"
+      id="sessionName"
+      placeholder="Enter session name..."
+    >
+
+    <!-- Close Tabs Option -->
+    <div class="option-row">
+
+      <input
+        type="checkbox"
+        id="closeTabsCheckbox"
+      >
+
+      <label for="closeTabsCheckbox">
+        Close tabs after parking
+      </label>
+
+    </div>
+
+    <!-- Save Session -->
+    <button
+      id="saveSessionBtn"
+      class="primary-btn"
+    >
+      🚗 Park Current Session
+    </button>
+
+    <!-- Search -->
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Search sessions..."
+    >
+
+    <!-- Status -->
+    <div id="status"></div>
+    <div class="stats-container">
+
+      <div class="stat-card">
+        <div id="totalSessions">0</div>
+        <span>Saved Sessions</span>
+      </div>
+    
+      <div class="stat-card">
+        <div id="totalTabs">0</div>
+        <span>Total Tabs Saved</span>
+      </div>
+    
+    </div>
+
+    <!-- Sessions -->
+    <div class="sessions-header">
+      <h2>Saved Sessions</h2>
+    </div>
+
+    <div id="sessionsList"></div>
+
+  </div>
+
+  <script src="popup.js"></script>
+
+</body>
+</html>

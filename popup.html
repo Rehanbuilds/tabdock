@@ -12,82 +12,117 @@
 
     <!-- Header -->
     <div class="header">
-
       <div class="brand">
-
         <img
           src="icons/logo.png"
           alt="TabDock"
           class="logo"
         >
-
         <div>
           <h1>TabDock</h1>
           <p>Save your browser like a save file.</p>
         </div>
-
       </div>
-
-    </div>
-
-    <!-- Session Name -->
-    <input
-      type="text"
-      id="sessionName"
-      placeholder="Enter session name..."
-    >
-
-    <!-- Close Tabs Option -->
-    <div class="option-row">
-
-      <input
-        type="checkbox"
-        id="closeTabsCheckbox"
-      >
-
-      <label for="closeTabsCheckbox">
-        Close tabs after parking
-      </label>
-
     </div>
 
     <!-- Save Session -->
-    <button
-      id="saveSessionBtn"
-      class="primary-btn"
-    >
-      🚗 Park Current Session
-    </button>
+    <div class="section">
+      <input
+        type="text"
+        id="sessionName"
+        placeholder="Enter session name..."
+      >
 
-    <!-- Search -->
-    <input
-      type="text"
-      id="searchInput"
-      placeholder="Search sessions..."
-    >
+      <div class="option-row">
+        <input type="checkbox" id="closeTabsCheckbox">
+        <label for="closeTabsCheckbox">Close tabs after parking</label>
+      </div>
+
+      <div class="option-row">
+        <input type="checkbox" id="skipDuplicatesCheckbox" checked>
+        <label for="skipDuplicatesCheckbox">Skip duplicate tabs</label>
+      </div>
+
+      <button id="saveSessionBtn" class="primary-btn">
+        🚗 Park Current Session
+      </button>
+    </div>
 
     <!-- Status -->
     <div id="status"></div>
-    <div class="stats-container">
 
+    <!-- Stats -->
+    <div class="stats-container">
       <div class="stat-card">
         <div id="totalSessions">0</div>
         <span>Saved Sessions</span>
       </div>
-    
       <div class="stat-card">
         <div id="totalTabs">0</div>
         <span>Total Tabs Saved</span>
       </div>
-    
+    </div>
+
+    <!-- Folders -->
+    <div class="section">
+      <div class="section-header">
+        <h2>📁 Folders</h2>
+      </div>
+
+      <div class="inline-row">
+        <input
+          type="text"
+          id="folderNameInput"
+          placeholder="New folder name..."
+        >
+        <button id="createFolderBtn" class="secondary-btn">Create</button>
+      </div>
+
+      <div id="folderFilters" class="folder-filters"></div>
+      <div id="foldersList" class="folders-list"></div>
     </div>
 
     <!-- Sessions -->
-    <div class="sessions-header">
-      <h2>Saved Sessions</h2>
+    <div class="section">
+      <div class="section-header">
+        <h2>Saved Sessions</h2>
+      </div>
+
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search sessions..."
+      >
+
+      <div id="sessionsList"></div>
     </div>
 
-    <div id="sessionsList"></div>
+    <!-- Backup & Transfer -->
+    <div class="section">
+      <div class="section-header">
+        <h2>📦 Backup & Transfer</h2>
+      </div>
+
+      <p class="section-desc">
+        Export your sessions and folders to move TabDock data to another computer.
+      </p>
+
+      <div class="backup-actions">
+        <button id="exportDataBtn" class="backup-btn export-btn">
+          Export Data
+        </button>
+        <button id="importDataBtn" class="backup-btn import-btn">
+          Import Data
+        </button>
+      </div>
+
+      <input
+        type="file"
+        id="importFileInput"
+        accept=".json,application/json"
+        class="hidden"
+      >
+    </div>
 
   </div>
 
